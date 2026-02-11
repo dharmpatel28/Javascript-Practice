@@ -1,0 +1,63 @@
+Write a JavaScript function to get all possible subset with a fixed length (for example 2) combinations in an array.
+<br>
+<br>
+
+<html>
+    <head>
+        <title>21</title>
+
+        Enter the size: <input type="text" id="arr">
+        
+        <br>
+        <br>
+
+        Enter the number of combinations: <input type="text" id="comb">
+        <br>
+        <br>
+
+        <button onclick="combinations()"> click </button>
+
+        <h4 id="arr1"></h4>
+        <h4 id="arr2"></h4>
+        <h4 id="arr3"></h4>
+        <h4 id="arr4"></h4>
+
+    </head>
+
+    <body>
+
+        <script>
+
+            function combinations() 
+            {
+                   
+                var array = []
+                var array1 = []
+                var size = document.getElementById("arr").value
+                var comb = document.getElementById("comb").value
+
+                for (var i = 0; i < size; i++)
+                {
+                    array[i] = prompt("Enter the element " + (i + 1))
+                }
+
+                    if(comb > 0)
+                    {
+                        document.getElementById("arr2").innerHTML = array
+                    }
+                    else
+                    {
+                        document.getElementById("arr3").innerHTML = "again"
+                    }
+                
+                 
+                document.getElementById("arr1").innerHTML = array
+
+
+            }
+
+        </script>
+
+    </body>
+
+</html>

@@ -1,0 +1,57 @@
+<!-- Write a JavaScript program to replace every character in a given string with the character following it in the alphabet.-->
+
+<html>
+    <head>
+        <title>49 </title>
+
+        Enter the String: <input type="text" id="str">
+        
+        <br>
+        <br>
+
+        <button onclick="String()"> Click </button>
+
+        <h4 id="ans" ></h4>
+        
+        <h4 id="ans1" ></h4>
+
+
+    </head>
+
+    <body> 
+
+    <script>
+
+       function String() 
+       {
+            str = document.getElementById("str").value
+            var s = str.split('')
+
+            for (var i = 0; i < s.length; i++)
+            {
+                switch (s[i])
+            {
+                case ' ' :
+                break;
+
+                case 'a' :
+                s[i] = 'b' 
+                
+                case 'A' :
+                s[i]='B'
+
+                default :
+                s[i] = str.fromCharCode(1 + s[i].charCodeAt(97))
+            }
+
+                document.getElementById("ans").innerHTML = s.join("")
+
+            }
+            
+       }
+           
+
+    </script>
+
+    </body>
+</html>

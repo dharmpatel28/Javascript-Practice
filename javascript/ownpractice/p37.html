@@ -1,0 +1,52 @@
+    <!-- Write a JavaScript program to create new string with first 3 characters are in lower case from a given string. If the string length is less than 3 convert all the characters in upper case-->
+
+    <html>
+        <head>
+            <title>37 </title>
+
+            Enter the String: <input type="text" id="str">
+            
+            <br>
+            <br>
+
+            <button onclick="String()"> Click </button>
+
+            <h4 id="ans" ></h4>
+            
+            <h4 id="ans1" ></h4>
+
+            <h4 id="ans2" ></h4>
+
+            <h4 id="ans3" ></h4>
+
+
+        </head>
+
+        <body> 
+
+        <script>
+
+        function String() 
+        {
+
+            str =  document.getElementById("str").value
+            if(str.length < 3)
+            {
+                    document.getElementById("ans").innerHTML=str.toUpperCase()
+            }
+
+            else
+            {
+                document.getElementById("ans").innerHTML= ( (str.substring(0, 3)).toLowerCase() + str.substring(3, str.length) ) 
+                document.getElementById("ans1").innerHTML= " In reverse: " + str.split("").reverse().join("")
+                document.getElementById("ans2").innerHTML= " In alphabetical order: " + str.split("").sort().join("")
+                document.getElementById("ans3").innerHTML= " Vowels are: " + str.replace(/[^aeiou]/gi, "").length
+            }
+
+        }
+            
+
+        </script>
+
+        </body>
+    </html>

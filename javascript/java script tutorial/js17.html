@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object prototype</title>
+</head>
+
+<body>
+
+    object prototype
+
+    <div class="container">
+        <h1 id="heading"> Children, Parent and Traversing the DOM </h1>
+        <div> child 1
+            <ul class="this">
+                <li class="childul"> this</li>
+                <li class="childul"> is a</li>
+                <li class="childul"> list of </li>
+                <li class="childul"> my dream</li>
+            </ul>
+        </div>
+        <div class="child">child 2</div>
+        <div class="child">child 3</div>
+        <div class="child">child 4</div>
+        <form>
+            <a href="http://"> Go to code </a> <br> <br>
+            Select this website: <input type="text" id="">
+            <input type="button" value="submit">
+        </form> <br> <br>
+
+    </div>
+    <div class="no">this is a dummy div1</div>
+    <div class="no">this is a dummy div2</div>
+    <div class="no">this is a dummy div3</div>
+
+</body>
+
+<script>
+
+    let obbj = {
+        name: "harry",
+        channel: "code with harry",
+        add: "mars"
+    }
+    console.log(obbj)
+
+    function obj(givenName) {
+        this.name = givenName
+    }
+
+    obj.prototype.getName = function () {
+        return this.name
+    }
+
+    obj.prototype.setName = function (newName) {
+        this.name = newName
+    }
+
+        let obj2 = new obj("dharm")
+        console.log(obj2)
+
+ </script>
+
+</html>

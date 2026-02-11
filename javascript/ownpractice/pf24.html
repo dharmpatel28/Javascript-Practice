@@ -1,0 +1,76 @@
+Write a JavaScript function to apply Bubble Sort algorithm.
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>24</title>
+
+    Enter the size: <input type="text" id="size">
+
+    <br>
+    <br>
+
+    <!-- <button onclick="bubblesort()"> click </button> -->
+
+    <h4 id="str"></h4>
+    <h4 id="str1"></h4>
+    <h4 id="str2"></h4>
+    <h4 id="str3"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function bubblesort(arr) {
+            var size = document.getElementById("size").value
+
+            var arr = []
+
+            var swap
+            var n = arr.length -1
+
+            for (var i = 0; i < size; i++) 
+                {
+                    arr[i] = prompt("Enter the element: " + (i + 1))
+                }
+            
+
+            do {
+                swap = false
+
+                for (var j = 0; j < n; j++) {
+
+                    if (arr[j] < arr[j + 1]) {
+
+                        var temp = arr[j]
+                        arr[j] = arr[j + 1]
+                        arr[j + 1] = temp
+                        swap = true
+
+                        //document.getElementById("str1").innerHTML = "i " + arr
+                    }
+
+                }
+                n--
+                
+            }while(swap)
+
+            document.getElementById("str").innerHTML = "a" + arr
+        }
+
+        console.log(bubblesort(2,13,2,4,5,6,7,8,9))
+
+    </script>
+
+
+
+
+
+</body>
+
+</html>

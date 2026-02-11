@@ -1,0 +1,53 @@
+<!--Write a JavaScript program to create a new string of 4 copies of the last 3 characters of a given original string. The length of the given string must be 3 and above-->
+
+<html>
+    <head>
+        <title>58 </title>
+
+        Enter the String: <input type="text" id="str">
+
+        <br>
+        <br>
+
+        Enter how many times string will repeat: <input type="text" id="times">
+
+        <br>
+        <br>
+
+        <button onclick = Repeat() > Click </button>
+
+        <h4 id = "ans"></h4>
+        <h4 id = "ans1"></h4>
+        <h4 id = "ans2"></h4>
+
+    </head>
+
+    <body> 
+
+    <script>
+
+        function Repeat(str) 
+        {
+
+            string = document.getElementById("str").value
+
+            n = document.getElementById("times").value
+
+            if (string.length >= 3)
+            {
+                document.getElementById("ans").innerHTML = string.substring(0, string.length) + " " + string.substring(string.length, string.length - 3).repeat(n)
+
+                mid = (string.length+1)/2
+                document.getElementById("ans2").innerHTML = mid + " " + string.slice(mid-2, mid + 1)
+            }
+
+            else
+            {
+                document.getElementById("ans1").innerHTML = "not possible"
+            }
+        }
+
+    </script>
+
+    </body>
+</html>

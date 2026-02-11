@@ -1,0 +1,42 @@
+Write a JavaScript function which accepts an argument and returns the type.
+<br>
+<br>
+
+<html>
+    <head>
+        <title>9</title>
+
+        Enter your text: <input type = "text" id = "num">
+
+        <br>
+        <br>
+
+        <button onclick="prime()"> click </button>
+
+        <h4 id="num1"></h4>
+        <h4 id="num2"></h4>
+        <h4 id="num3"></h4>
+        <h4 id="num4"></h4>
+
+    </head>
+
+    <body>
+
+        <script>
+
+            function prime() 
+            {
+                    var n =  document.getElementById("num").value
+
+                    document.getElementById("num1").innerHTML = typeof n == "number" ? "number" : "numb"
+                    document.getElementById("num2").innerHTML = typeof n == "boolean" ? "boolean": "bool"
+                    document.getElementById("num3").innerHTML = typeof n == "string" ? "string" : "str"
+                    document.getElementById("num4").innerHTML = typeof n =="object" ? "object" : "obj"
+
+            }
+
+        </script>
+
+    </body>
+
+</html>

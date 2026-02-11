@@ -1,0 +1,49 @@
+<!--Write a JavaScript program to create a new string of specified copies (positive number) of a given string.-->
+
+    <html>
+        <head>
+            <title>57 </title>
+
+            Enter the String: <input type="text" id="str">
+
+            <br>
+            <br>
+
+            Enter how many times string will repeat: <input type="text" id="times">
+
+            <br>
+            <br>
+
+            <button onclick = Repeat() > Click </button>
+
+            <h4 id = "ans"></h4>
+            <h4 id = "ans1"></h4>
+
+        </head>
+
+        <body> 
+
+        <script>
+
+            function Repeat(str) 
+            {
+
+                string = document.getElementById("str").value
+
+                n = document.getElementById("times").value
+
+                if ( n < 0 )
+                {
+                   document.getElementById("ans").innerHTML = "not possible"
+                }
+
+                else
+                {
+                    document.getElementById("ans1").innerHTML = "your string will be: " + string.repeat(n)
+                }
+            }
+
+        </script>
+
+        </body>
+    </html>

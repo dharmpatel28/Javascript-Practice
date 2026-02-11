@@ -1,0 +1,64 @@
+<!-- Write a JavaScript program to find the larger value between the first or last and set all the other elements with that value. Display the new array. -->
+
+<html>
+
+<head>
+  <title>74  </title>
+
+  Enter the size of the array: <input type="number" id="size" >
+
+  <br>
+  <br>
+
+  <button onclick="array()"> click </button>
+ 
+
+  <h4 id="ans"></h4>
+  <h4 id="ans1"></h4>
+  <h4 id="ans2"></h4>
+
+
+</head>
+
+<body>
+
+  <script>
+
+    function array()
+    {
+
+        var num = []
+        
+        var size = document.getElementById("size").value
+
+        for (var i = 0; i < size; i++)
+        {
+            num[i] = prompt("Enter Element: " + (i + 1)) 
+
+            if (num[0] > num[num.length-1])
+            {
+                num[num.length]=num[0]
+                //num[2] = num[0]
+                document.getElementById("ans1").innerHTML ="if first element is largest: " + num[i].substring(num[0],num[num.length])
+            }
+              
+            else
+            {
+                num[num.length] = num[num.length-1]
+                //num[1] = num[2]
+                document.getElementById("ans2").innerHTML ="if last element is largest: " + num[i].substring(num[0],num[num.length])//num[0]+ " " + num[1] + " " + num[2]
+
+            }
+          }
+              
+
+    }
+
+
+
+
+  </script>
+
+</body>
+
+</html>

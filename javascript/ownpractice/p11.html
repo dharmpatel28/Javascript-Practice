@@ -1,0 +1,39 @@
+<!-- Write a JavaScript program to convert temperatures to and from Celsius, Fahrenheit.  Go to the editor
+[ Formula : c/5 = (f-32)/9 [ where c = temperature in Celsius and f = temperature in Fahrenheit ] -->
+
+<html>
+    <head>
+        <title>11. temperature </title>
+        
+        <h4 id="cel" ></h4>
+        <h4 id="fah"></h4> 
+
+
+    </head>
+
+    <body> 
+
+    <script>
+
+       function Celsius(c) 
+       {
+           var cTemp = c 
+           f = (c * 9/5) + 32
+           console.log(f)
+           document.getElementById("cel").innerHTML = "Celcius to farenheit is " + f 
+       }
+       
+       function Fahrenheit(f) 
+       {
+           var fTemp = f
+           c = (5*(f-32))/9
+           console.log(c)
+           document.getElementById("fah").innerHTML ="Fahrenheit to celcius is " +c 
+       }
+       Celsius(60)
+       Fahrenheit(45)
+
+    </script>
+
+    </body>
+</html>

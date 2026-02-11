@@ -1,0 +1,40 @@
+Write a JavaScript program to calculate the factorial of a number
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>factorial</title>
+
+    Enter the number: <input type="number" id="fact">
+
+    <br>
+    <br>
+
+    <button onclick="factorial()">click</button>
+
+    <h4 id="f1"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function factorial() {
+            var n = document.getElementById("fact").value;
+
+            for (var i = n-1; i >= 1; i--) {
+                n = n * i
+            }
+
+            document.getElementById("f1").innerHTML = n
+        }
+
+    </script>
+
+</body>
+
+</html>

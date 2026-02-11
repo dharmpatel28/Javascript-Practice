@@ -1,0 +1,45 @@
+<html>
+
+<head>
+    <title> functions </title>
+</head>
+
+<body>
+    function
+   <h1>Functions</h1> 
+
+    <script> 
+
+    function greet(name, thank) 
+    {
+        console.log(`happy birthday.. ${name}, I hope you enjoyed your event.. ${thank}`)
+    }
+    let name = 'man'
+    let thank = 'Thanks'
+
+    greet(name, thank)
+
+    const myobj = {
+        name: 'man',
+        game: function(){
+            return 'gta'
+        }
+    }
+    console.log(myobj.game)
+       
+    arr = ['fruit', 'vegetables']
+    arr.forEach(function(element, index, array){
+        console.log(element, index)
+    })
+
+    var i = 234
+    console.log(i)
+    function ui(name) { 
+        return `this is a ${name} ui`
+    }
+    console.log(ui('dharm'), i)
+
+    </script>
+</body>
+
+</html>

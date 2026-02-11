@@ -1,0 +1,42 @@
+<!-- Write a JavaScript to add two positive integers without carry.-->
+<html>
+
+<head>
+    <title>74 </title>
+
+    Enter first number: <input type="number" id="fir">
+
+    <br>
+    <br>
+
+    Enter second number: <input type="number" id="sec">
+
+    <br>
+    <br>
+
+    <button onclick="sum()"> click </button>
+
+
+    <h4 id="ans"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function sum()
+        {
+            n1 = document.getElementById("fir").value
+            n2 = document.getElementById("sec").value
+
+            n = parseInt(n1) + parseInt(n2) 
+
+            document.getElementById("ans").innerHTML =  n
+        }
+
+    </script>
+
+</body>
+
+</html>

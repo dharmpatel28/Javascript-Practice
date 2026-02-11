@@ -1,0 +1,65 @@
+Write a JavaScript function to find the first not repeated character
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>23</title>
+
+    Enter the string:<input type="text" id="str">
+    <br>
+    <br>
+
+    <button onclick="character()"> click </button>
+    <br>
+    <br>
+
+    <h4 id="chr"></h4>
+    <h4 id="chr1"></h4>
+    <h4 id="chr2"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function character() {
+            string = document.getElementById("str").value;
+
+            var a = string.split("")                                                                        
+
+            var result = ''
+
+            var ctr = 0
+
+            for (var i = 0; i < a.length; i++) {
+                ctr = 0
+                console.log(a[i])
+
+                for (var j = 0; j < a.length; j++) {
+                    if (a[i] === a[j]) {
+                        
+                        console.log(a[j])
+                        console.log(ctr = ctr + 1)
+                        
+                    }
+                }
+
+                if (ctr < 2) {
+                    result = a[i]
+                    break
+                }
+
+            }
+            document.getElementById("chr").innerHTML = result
+
+        }
+
+    </script>
+
+</body>
+
+</html>

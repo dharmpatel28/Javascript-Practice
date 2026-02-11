@@ -1,0 +1,48 @@
+<!-- Write a JavaScript program to get the difference between a given number and 13, if the number is greater than 13 return double the absolute difference. -->
+
+<html>
+    <head>
+        <title>15 </title>
+        
+        Enter the value of n: <input type="number" id="num">
+
+        <br>
+        <br>
+        
+        <button onclick="difference()"> Click </button>
+
+        <h4 id = "num1"></h4>
+
+        <h4 id = "num2"></h4>
+
+
+    </head>
+
+    <body> 
+
+    <script>
+
+        function difference()
+        {
+            n = document.getElementById("num").value;
+            console.log(n)
+
+            if ( n <= 13 )
+            {
+                 d = 13 - n
+                console.log(d)
+                document.getElementById("num1").innerHTML = "The difference for (< 13) is " + d
+            }
+
+            else 
+            {
+                 d = (n-13) * 2
+                 console.log(d)
+                document.getElementById("num2").innerHTML = "The difference for (>13) is " + d
+            }
+        }
+
+    </script>
+
+    </body>
+</html>

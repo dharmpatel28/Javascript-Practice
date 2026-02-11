@@ -1,0 +1,53 @@
+<!--Write a JavaScript program to calculate multiplication and division of two numbers (input from user)..-->
+<html>
+    <head>
+        <title>10. Input from user </title>
+        
+        <form> 
+
+        <label> Enter First Number: </label>
+        <input type="text" id="first">
+
+        <br> 
+        <br>
+
+        <label> Enter Second Number: </label>
+        <input type="text" id="second">
+
+        <br> 
+        <br>
+        
+        <input type = button onclick="MultiplyBy()" value="Multiply"> </button>
+
+        <input type = button onclick="DivideBy()" value="Divide"> </button>
+        
+        <h4 id="multiply"></h4>
+
+        <h4 id="divide"></h4>
+
+        </form>
+        
+    </head>
+
+    <body> 
+
+    <script>
+
+        function MultiplyBy()
+        {
+            num1 = document.getElementById("first").value;
+            num2 = document.getElementById("second").value;
+            document.getElementById("multiply").innerHTML ="Multiplication is " + num1 * num2
+        }
+
+        function DivideBy()
+        {
+            num1 = document.getElementById("first").value;
+            num2 = document.getElementById("second").value;
+            document.getElementById("divide").innerHTML ="Division is " + num1 / num2
+        }
+
+    </script>
+
+    </body>
+</html>

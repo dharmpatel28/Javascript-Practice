@@ -1,0 +1,55 @@
+<!--Write a JavaScript program to compute the sum of the two given integers. If the two values are same, then returns triple their sum-->
+
+<html>
+    <head>
+        <title>15 </title>
+        
+        Enter the value of first integer: <input type="number" id="first">
+
+        <br>
+        <br>
+
+        Enter the value of second integer: <input type="number" id="second">
+
+        <br>
+        <br>
+        
+        <button onclick="sum()"> Click </button>
+
+        <h4 id = "sum"></h4>
+
+        <h4 id = "newnum"></h4>
+        <h4 id = "newnum1"></h4>
+
+
+    </head>
+
+    <body> 
+
+    <script>
+
+        function sum()
+        {
+            const number1 = document.getElementById("first").value;
+            const number2 = document.getElementById("second").value;
+            const sum = number1 + number2;
+
+            document.getElementById("sum").innerHTML = "sum is " + (sum) ;
+
+            if ( number1 == number2 )
+            {
+                var newnum = ((number1) + (number2)) * 3
+                document.getElementById("newnum").innerHTML = "For 2 same integer sum is: " + newnum
+            }
+
+            // else 
+            // {
+            //    var newnum1 = (number1 + number2)
+            //    document.getElementById("newnum1").innerHTML = "sum is: " + newnum1 
+            // }
+        }
+
+    </script>
+
+    </body>
+</html>

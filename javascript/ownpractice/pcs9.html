@@ -1,0 +1,74 @@
+Write a JavaScript program to find the armstrong numbers of 3 digits.
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>numbers</title>
+
+    Enter the first digit: <input type="number" id="fact1">
+    <br>
+    <br>
+
+    Enter the second digit: <input type="number" id="fact2">
+    <br>
+    <br>
+
+    Enter the third digit: <input type="number" id="fact3">
+
+    <br>
+    <br>
+
+    <button onclick="Number()">click</button>
+
+    <h4 id="f1"></h4>
+    <h4 id="f2"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function Number() 
+    {
+        for ( var n1 = 1 ; n1 < 10 ; ++n1 )
+        {
+            for ( var n2 = 0 ; n2 < 10 ; ++n2 )
+            {
+                for ( var n3 = 0 ; n3 < 10 ; ++n3 )
+                {
+                    var n1 = document.getElementById("fact1").value;
+                    var n2 = document.getElementById("fact2").value;
+                    var n3 = document.getElementById("fact3").value;
+
+                    var pow = (Math.pow(n1,3) + Math.pow(n2,3) + Math.pow(n3,3))
+                    
+                    console.log( pow)
+                    
+                    
+                    if(n1,n2,n3 == pow)
+                    {
+                        document.getElementById("f1").innerHTML = pow
+                    }
+                    else
+                    {
+                        document.getElementById("f2").innerHTML = "number is not armstrong"
+                    }
+                }
+            }
+        }
+        
+       // document.getElementById("f1").innerHTML = n1+ ", "+ n2 + ", " + n3 + ", " + pow + ", " + plus                                                                       
+
+        
+    }
+    
+       
+    </script>
+
+</body>
+
+</html>

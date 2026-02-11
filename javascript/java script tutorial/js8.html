@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title> understanding DOM and creating a website layout</title>
+</head>
+<body>
+    understanding DOM and creating a website layout
+    <h1> understanding DOM and creating a website layout</h1>
+    <h2 id = "dh"></h2>
+    <div class="container">
+        <h2 id="heading">welcome</h2>
+        <div id="myfirst" class="child red good" id ='first'> child 1</div>
+        <div class="child"> <b> child 2 </b> </div>
+        <div class="child"> child 3</div>
+        <div class="child"> child 4</div> <br>
+
+        <form action = "none.html" method ="POST">
+
+            <a href="http://http://127.0.0.1:5500/js8.html"> go to.. code </a>
+            <br>
+            search this website:
+            <input type="text" name="hello" id="">
+            <input type="button" value="submit"
+        </form>
+
+    <script> 
+    
+        let a =document
+        // a=document.all
+        // a=document.body
+        //a=document.forms
+
+        // Array.from(a).forEach(function(element){
+        //     console.log(element)
+        // })
+        //a = document.links
+        //a=document.scripts
+        // a=document.images
+        // console.log(a)
+
+        let element = document.getElementById('myfirst')
+       // element = element.className
+       // element = element.childNodes
+       // element = element.parentNode
+        //   element.style.color = 'red'
+        //   element.innerText = 'name changed'
+        //   element = element.innerHTML = '<b>name changed</b>'
+        // console.log(element)
+
+
+        //single element selector
+       let sel = document.querySelector('myfirst')
+        sel = document.querySelector('.child')
+        sel = document.querySelector('b')
+       // console.log(sel)
+ 
+       // multi element selector
+
+       let elems = document.getElementsByClassName('child')
+       console.log(elems)
+    </script>
+</body>
+</html>

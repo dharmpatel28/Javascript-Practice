@@ -1,0 +1,52 @@
+Write a JavaScript program to construct the following pattern, using a nested for loop.
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>numbers</title>
+
+    Enter the number : <input type="number" id="fact1">
+    <br>
+    <br>
+
+    <button onclick="Number()">click</button>
+
+    <h4 id="f1"></h4>
+    <h4 id="f2"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function Number() 
+    {
+        
+        n = document.getElementById("fact1").value;
+
+       
+
+        for (var i = 0; i <= n ; i++)
+        {
+            for (var j = 1 ; j <= i ; j++)
+            {
+                var ch = ch + ("*") // (i) or (j) for different patterns
+            }
+        
+            console.log(ch)
+            ch = ' '
+            
+        }
+        
+    }
+    
+       
+    </script>
+
+</body>
+
+</html>

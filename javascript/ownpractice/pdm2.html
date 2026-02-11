@@ -1,0 +1,41 @@
+<html>
+
+<head>
+    
+    <title>Return first and last name from a form - w3resource</title>
+    
+</head>
+
+<body>
+    <form id="form1">
+        First name: <input type="text" id = "name" value="dd">
+        <br>
+        Last name: <input type="text" id = "surname">
+        <br>
+
+        <button onclick="getFormvalue()"> submit </button>
+
+        <h1 id = "one"></h1>
+        <h2 id = "two"></h2>
+
+    </form>
+
+    <script>
+        function getFormvalue() {
+            var x = document.getElementById("form1");
+            // for (var i = 0; i < x.length; i++) {
+ 
+            // }
+
+             
+            y = document.getElementById("name").value
+            z= document.getElementById("surname").value
+
+               document.getElementById("one").innerHTML = y
+               document.getElementById("two").innerHTML = z
+        }
+
+    </script>
+</body>
+
+</html>

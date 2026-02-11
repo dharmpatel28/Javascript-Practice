@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>classes and objects</title>
+</head>
+classes and objects
+
+<body>
+    <script>
+
+        class Employee {
+            // constructor: to add the real name , division...
+            constructor(givenname, givenexperience, givendivision) {
+                this.name = givenname;
+                this.experience = givenexperience;
+                this.division = givendivision;
+            }
+
+            slogan() {
+                return `I am ${this.name} and this company is best`;
+            }
+
+            joiningYear() {
+                return 2020 - this.experience
+            }
+
+            static add(a,b) {
+                return a + b
+            }
+        }
+        // we ca use this without creating object
+        //console.log(Employee.add(2,4))
+
+        let dharm = new Employee("dharm", 6, "programmer")
+        console.log(dharm)
+
+        class Programmer extends Employee {
+            constructor(givenname, givenexperience, givendivision, Language){
+            super(givenname, givenexperience, givendivision)
+            this.language = Language
+            }
+        }
+
+    </script>
+</body>
+
+</html>

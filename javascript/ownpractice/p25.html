@@ -1,0 +1,48 @@
+Write a JavaScript function that accept a list of country names as input and returns the longest country name as output
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>25</title>
+
+    <!-- Enter the country name : <input type="text" id="name">
+
+    <br>
+    <br> -->
+
+    <button onclick="lword()">click</button>
+
+    <h4 id="str"></h4>
+    <h4 id="str1"></h4>
+    <h4 id="str2"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function lword(name)
+        {
+            //name = document.getElementById("name").value
+
+           return name.reduce(function(lname,country)
+            {
+               return lname.length > country.length ? lname : country
+            }, "" )
+
+        }
+        console.log(lword(["Australia", "Germany", "United States of America"]))
+
+    </script>
+
+
+
+
+
+</body>
+
+</html>

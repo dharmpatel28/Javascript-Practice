@@ -1,0 +1,43 @@
+<!-- Write a JavaScript program to rotate the string 'w3resource' in right direction by periodically removing one letter from the end of the string and attaching it to the front. -->
+
+<html>
+    <head>
+        <title>5. String</title>
+        
+       <h4> Rotation of String:</h4>
+        <h4 id = "rotate"></h4>
+
+    </head>
+
+    <body> 
+
+    <script>
+      var myVar = setInterval(() => {
+          myFunction()
+      }, 4000);
+
+      var word = "Dharm Patel"
+      console.log(word);
+
+      var newString = word.split("")
+      console.log(newArray);
+
+      function myFunction() 
+      {
+          var letter = newString.pop()
+          console.log(letter);
+
+          var newWord = newString.unshift(letter)
+          console.log(newWord);
+
+         var theWord = newString.join("")
+          console.log(theWord);
+
+          document.getElementById("rotate").innerHTML=theWord
+      }
+           
+       
+    </script>
+
+    </body>
+</html>

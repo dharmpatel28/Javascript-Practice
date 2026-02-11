@@ -1,0 +1,49 @@
+Write a JavaScript function that checks whether a passed string is palindrome or not?
+<br>
+<br>
+
+<html>
+    <head>
+        <title>1. functions-palindrome</title>
+
+        Enter the string: <input type="text" id="string">
+        
+        <br>
+        <br>
+
+        <button onclick="palindrome()"> click </button>
+
+        <h4 id="str"></h4>
+        <h4 id="str1"></h4>
+        <h4 id="str2"></h4>
+        <h4 id="str3"></h4>
+
+    </head>
+
+    <body>
+
+        <script>
+
+            function palindrome() 
+            {
+                string = document.getElementById("string").value
+
+                document.getElementById("str").innerHTML ="original string: " + string
+
+                revstring = string.split("").reverse().join("")
+                document.getElementById("str1").innerHTML = revstring
+
+                if ( string === revstring )
+                {
+                    document.getElementById("str2").innerHTML = "string is palindrome"
+                }
+                else
+                {
+                    document.getElementById("str3").innerHTML = "string is not palindrome"
+                }
+            }
+
+        </script>
+
+    </body>
+</html>

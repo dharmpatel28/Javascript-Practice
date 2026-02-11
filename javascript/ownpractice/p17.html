@@ -1,0 +1,48 @@
+<!--Write a JavaScript program to compute the absolute difference between a specified number and 19. Returns triple their absolute difference if the specified number is greater than 19-->
+
+<html>
+    <head>
+        <title>17 </title>
+        
+        Enter the value of n: <input type="number" id="num">
+
+        <br>
+        <br>
+        
+        <button onclick="difference()"> Click </button>
+
+        <h4 id = "num1"></h4>
+
+        <h4 id = "num2"></h4>
+
+
+    </head>
+
+    <body> 
+
+    <script>
+
+        function difference()
+        {
+            n = document.getElementById("num").value;
+            console.log(n)
+
+            if ( n > 19 )
+            {
+                 d = (n - 19) * 3
+                console.log(d)
+                document.getElementById("num1").innerHTML = "The difference for (> 19) is " + d
+            }
+
+            else 
+            {
+                 d = (19 - n) 
+                 console.log(d)
+                document.getElementById("num2").innerHTML = "The difference for (< 19) is " + d
+            }
+        }
+
+    </script>
+
+    </body>
+</html>

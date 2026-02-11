@@ -1,0 +1,54 @@
+Happy - Unhappy number
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>numbers</title>
+
+    Enter the first number: <input type="number" id="fact">
+
+    <br>
+    <br>
+
+    Enter the second number: <input type="number" id="facts">
+
+    <br>
+    <br>
+
+    <button onclick="Number()">click</button>
+
+    <h4 id="f1"></h4>
+    <h4 id="f2"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function Number() 
+        {
+            var  n = parseInt(document.getElementById("fact").value);
+            var  n1 = parseInt(document.getElementById("facts").value);
+
+            var m1 = n * n
+
+            var m2 = n1 * n1
+
+            
+            var m = parseInt(m1 + m2);
+
+
+            document.getElementById("f1").innerHTML = "your number is: " + n + n1
+            document.getElementById("f2").innerHTML = m 
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>  Children, Parent and Traversing the DOM  </title>
+</head>
+<body>
+    <div class="container">
+        <h1 id="heading"> Children, Parent and Traversing the DOM  </h1>
+        <div id="myfirst" class="child red good"> child 1 
+            <ul class="this">
+                <li class="childul"> this</li>
+                <li class="childul"> is a</li>
+                <li class="childul"> list of </li>
+                <li class="childul"> my dream</li>
+            </ul>
+        </div>
+        <div class="child">child 2</div>
+        <div class="child">child 3</div>
+        <div class="child">child 4</div>
+        <form> 
+            <a href="http://"> Go to code </a> <br> <br> 
+            Select this website: <input type="text" id="">
+            <input type="button" value="submit">
+        </form> <br> <br>  
+      
+    </div>  
+    <div class="no">this is a dummy div1</div>
+    <div class="no">this is a dummy div2</div>
+    <div class="no">this is a dummy div3</div>
+</body>      
+
+<script> 
+
+  let element = document.createElement('li')
+  element.className
+  console.log(element)
+
+
+//   let ul =document.querySelector('ul.this')
+//   ul.appendChild(element)
+//   console.log(ul)
+//   element.innerHTML ="This is created by using append child. <b>text are bold only in we use innerHTML</b>" 
+
+//   let text = document.createTextNode('......I am a textnode')
+//   console.log(text)
+//   element.appendChild(text)
+
+    let element2 = document.createElement('h3')
+    element2.id="element2"
+    let tnode = document.createTextNode('This a replacement in h3')
+    element2.appendChild(tnode)
+    element.replaceWith(element2)
+
+</script>
+
+</html>

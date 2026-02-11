@@ -1,0 +1,54 @@
+<html>
+
+<head>
+    <title> for, while and do while loop </title>
+</head>
+
+<body>
+    <h1>for, while and do while loop</h1>
+
+    <script>
+        for( i=0; i<10; i++)  
+        {
+        console.log(i)
+        }
+
+        console.log('while loop')
+        let j=0
+        while(j<6)
+        {
+            console.log(j+1)
+            j+=1
+        }
+
+        console.log('do while loop') 
+        let k =0 
+        do{
+
+            // if(k==2)
+            // {
+            //     k+=1
+            //     continue    // to skip the number
+            // }
+
+            console.log(k)
+
+            // if(k===3)
+            // {
+            //     break  // to break the loop  
+            // }
+
+            k+=1
+        } while (k<5)
+        
+        console.log('arr')
+        let arr = [1,2,3,4,5]
+        arr.forEach(function(element)
+        {
+            console.log(element)
+        })
+
+    </script>
+
+</body>
+</html>

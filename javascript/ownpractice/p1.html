@@ -1,0 +1,35 @@
+<!-- 1. Write a JavaScript program to display the current day and time in the following format. -->
+
+<html>
+    <head>
+        <title>1. Day and Time</title>
+        
+        <h3>Today's Date:</h3>
+        <h3 id="date"></h3>
+
+        <h3>Today's Day:</h3>
+        <h3 id="day"></h3>
+         
+        <h3>Today's Time:</h3>
+        <h3 id="hour" ></h3>
+        <h3 id="minute"></h3>
+        <h3 id="second"></h3>
+
+    </head>
+
+    <body> 
+
+        <script>
+
+            let d = new Date();
+            {
+                document.getElementById("date").innerHTML = d.getDate();
+                document.getElementById("day").innerHTML = d.getDay();
+                document.getElementById("hour").innerHTML = d.getHours();
+                document.getElementById("minute").innerHTML = d.getMinutes();
+                document.getElementById("second").innerHTML = d.getSeconds();
+            }
+          
+        </script>
+    </body>
+</html>

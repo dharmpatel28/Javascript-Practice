@@ -1,0 +1,45 @@
+Write a JavaScript program to compute the sum of an array of integers.
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>factorial</title>
+
+    Enter the size: <input type="number" id="size">
+
+    <br>
+    <br>
+
+    <button onclick="array()">click</button>
+
+    <h4 id="a1"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function array() 
+        {
+            var array = [];
+            var size = document.getElementById("size").value;
+            var sum = 0
+
+            for (var i = 0; i < size; i++)
+            {
+                array[i] = parseInt(prompt("Enter array element: " + (i + 1)))
+                sum = sum + array[i]
+            }
+
+            document.getElementById("a1").innerHTML = sum
+        }
+
+    </script>
+
+</body>
+
+</html>

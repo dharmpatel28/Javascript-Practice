@@ -1,0 +1,22 @@
+<!-- Write a JavaScript program to get the current date. -->
+
+<html>
+    <head>
+        <title>Date</title>
+        
+        <h4>3.Current Date:</h4>
+        <h4 id = "date"></h4>
+
+    </head>
+
+    <body> 
+
+    <script>
+       let d = new Date(); 
+       {
+           document.getElementById("date").innerHTML = d.getDate() + "/ " + d.getMonth() + "/ " + d.getFullYear();
+       }   
+    </script>
+
+    </body>
+</html>

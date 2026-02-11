@@ -1,0 +1,48 @@
+Find the second lowest and second greatest numbers from an array
+<br>
+<br>
+
+<html>
+    <head>
+        <title>11</title>
+
+        Enter the size: <input type="text" id="arr">
+        
+        <br>
+        <br>
+
+        <button onclick="array()"> click </button>
+
+        <h4 id="arr1"></h4>
+        <h4 id="arr2"></h4>
+        <h4 id="arr3"></h4>
+
+    </head>
+
+    <body>
+
+        <script>
+
+            function array() 
+            {
+                
+                var input = []
+                var size = document.getElementById("arr").value
+
+                for (var i = 0; i < size; i++)
+                {
+                    input[i] = prompt("Enter the element " + (i + 1))
+                }
+                document.getElementById("arr1").innerHTML = "Array element:" + input.sort() 
+                document.getElementById("arr2").innerHTML = "Second lowest: " + input[1] 
+                document.getElementById("arr3").innerHTML = "Second highest: " + input[input.length-2]
+
+
+
+            }
+
+        </script>
+
+    </body>
+
+</html>

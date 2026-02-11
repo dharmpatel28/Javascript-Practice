@@ -1,0 +1,44 @@
+<!-- Write a JavaScript program to reverse the elements of a given array of integers length 3. -->
+
+<html>
+
+<head>
+  <title>71. array </title>
+
+  <button onclick="array()"> click </button>
+
+  <h4 id="ans"></h4>
+  <h4 id="ans1"></h4>
+  <h4 id="ans2"></h4>
+
+
+</head>
+
+<body>
+
+  <script>
+
+    function array()
+    {
+
+        var num = []
+        var size = 3
+
+        for (var i = 0; i < size; i++)
+        {
+            num[i] = prompt("Enter Element: " + (i + 1)) 
+        }
+
+        document.getElementById("ans").innerHTML = "original string: " + num 
+        document.getElementById("ans1").innerHTML = "reverse string: " + num.reverse()
+
+    }
+
+
+
+
+  </script>
+
+</body>
+
+</html>

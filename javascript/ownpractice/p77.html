@@ -1,0 +1,63 @@
+    <!-- Write a JavaScript code to divide a given array of positive integers into two parts. First element goes to first part, 
+    second element goes to second part, and third element goes to first part and so on. Now compute the sum of two parts and store into an array of size two.-->
+
+    <html>
+        <head>
+            <title>37 </title>
+
+            <!-- Enter the array of positive integers: <input type="text" id="arr">
+
+            <br>
+            <br> -->
+            
+            Enter the size of array: <input type="text" id="size">
+
+            <br>
+            <br>
+
+            <button onclick="Array()"> Click </button>
+
+            <h4 id="ans" ></h4>
+            <h4 id="ans1" ></h4>
+            <h4 id="ans2" ></h4>
+
+        </head>
+
+        <body> 
+
+        <script>
+
+        function Array() 
+        {
+
+            var array = []
+
+            var size = document.getElementById("size").value
+
+            const result = [0,0]
+
+            for (var i = 0; i < size; i++)
+            {
+                array[i] = prompt("Enter element: " + (i + 1))
+
+               if ( i % 2 )
+               {
+                   result[1] = result[1] + array[i]
+               }
+               
+               else
+               {
+                result[0] = result[0] + array[i]
+               }
+            }
+            
+            document.getElementById("ans").innerHTML = array
+            document.getElementById("ans1").innerHTML = result
+
+        }
+            
+
+        </script>
+
+        </body>
+    </html>

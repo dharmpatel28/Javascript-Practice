@@ -1,0 +1,64 @@
+<!--Write a JavaScript program to check whether two arrays of integers of same length are similar or not. The arrays will be similar if one array can be obtained from another array by swapping at most one pair of elements.-->
+
+<html>
+
+<head>
+    <title>87 </title>
+
+    Enter size of array: <input type="number" id="size">
+    <br>
+    <br>
+
+    <button onclick="array()">click</button>
+    <br>
+    <br>
+
+    <h4 id="arr1"></h4>
+    <h4 id="arr2"></h4>
+    <h4 id="arr3"></h4>
+    <h4 id="arr4"></h4>
+    
+
+</head>
+
+<body>
+
+    <script>
+
+function array() 
+    {
+        var num = []
+        var nums = []
+        size = document.getElementById("size").value
+
+        for (var i = 0; i < size; i++)
+        {
+            num[i] = prompt("Enter Array element: " +  (i + 1))
+        }
+        console.log(num)
+        for (var j = 0; j < size; j++)
+        {
+            nums[j] = prompt("Enter array element:" + (j + 1))
+        }
+        // console.log(num[0, num.length])
+
+            if (num[0] !== nums[0])
+            {
+                document.getElementById("arr3").innerHTML = "Array is diff"
+            }
+
+            else
+            {
+                document.getElementById("arr4").innerHTML = "Array is same"
+            }
+
+            document.getElementById("arr1").innerHTML= "Array 1: " + num 
+            document.getElementById("arr2").innerHTML= "Array 2: " + nums
+
+    }
+
+    </script>
+
+</body>
+
+</html>

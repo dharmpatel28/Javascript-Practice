@@ -1,0 +1,51 @@
+<!--Write a JavaScript program to check whether 1 appears in first or last position of a given array of integers. The array length must be greater or equal to 1-->
+
+<html>
+
+<head>
+  <title>71. array </title>
+
+  <button onclick="array()"> click </button>
+
+  <h4 id="ans"></h4>
+  <h4 id="ans1"></h4>
+  <h4 id="ans2"></h4>
+
+
+</head>
+
+<body>
+
+  <script>
+
+    function array() {
+
+      var num = []
+      var size = 4
+
+      for (var i = 0; i < size; i++) {
+        num[i] = prompt('Enter Element ' + (i + 1))
+
+        if (num[0] == 1 || num[num.length - 1] == 1)
+        {
+          document.getElementById("ans1").innerHTML = ("true")
+        }
+        else
+        {
+          document.getElementById("ans2 ").innerHTML =("false")
+        }
+      }
+      
+      document.getElementById("ans").innerHTML = "Array element are: "+num
+
+
+    }
+
+
+
+
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,55 @@
+Write a JavaScript program to compute the greatest common divisor
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>gcd</title>
+
+    Enter the first number : <input type="number" id="first">
+    <br>
+    <br>
+
+    Enter the second number : <input type="number" id="second">
+    <br>
+    <br>
+
+    <button onclick="Gcd()">click</button>
+
+    <h4 id="f1"></h4>
+    <h4 id="f2"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function Gcd() {
+
+            a = document.getElementById("first").value;
+            b = document.getElementById("second").value;
+            var gcd
+
+            if (a > b) {
+              a = a - b
+            }
+            else {
+                b = b - a
+                //document.getElementById("f2").innerHTML = "not possible"
+            }
+            gcd  = a
+
+            document.getElementById("f1").innerHTML = gcd
+
+
+        }
+
+
+    </script>
+
+</body>
+
+</html>

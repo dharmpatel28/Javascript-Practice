@@ -1,0 +1,59 @@
+Write a JavaScript function that accepts a number as a parameter and check the number is prime or not.
+<br>
+<br>
+
+<html>
+    <head>
+        <title>8. prime</title>
+
+        Enter the number: <input type="text" id="num">
+        
+        <br>
+        <br>
+
+        <button onclick="prime()"> click </button>
+
+        <h4 id="num"></h4>
+        <h4 id="num1"></h4>
+        <h4 id="num2"></h4>
+        <h4 id="num3"></h4>
+
+    </head>
+
+    <body>
+
+        <script>
+
+            function prime() 
+            {
+                n = document.getElementById("num").value
+
+                prime = true
+
+                if ( n == 1 ) 
+                {   
+                    document.getElementById("num").innerHTML = "it is neither prime nor composite"
+                }
+
+                else if (n > 1 ) 
+                {
+
+                    for ( i = 2; i < n; i++ ) 
+                    {
+                        if ( n % i == 0)
+                        {
+                            prime = false
+                            document.getElementById("num1").innerHTML = prime
+                            break
+                        }
+                    }
+                    
+                }
+
+            }
+
+        </script>
+
+    </body>
+
+</html>

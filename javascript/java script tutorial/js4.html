@@ -1,0 +1,80 @@
+<html>
+
+<head>
+    <title>If else condition and switches in javascript</title>
+</head>
+
+<body>
+    <h1>If else condition and switches in javascript</h1>
+
+    <script>
+        const age = 55
+        const vari = 34 
+        const doesDrive = true
+
+        if (age == 19) // compare value
+        {
+            console.log('Age is 19')
+        }
+
+        else if (age === 65) // compare both value and type
+        {
+            console.log('Age is 65')
+        }
+
+        else if (age !== 65) // if value and type are not matched
+        {
+             console.log('Age is not 65 ')
+        }
+
+        else 
+        {
+            console.log('Age is not 19')
+        }
+
+        if (typeof vari !== 'undefined')
+        {
+            console.log('Vari is defined')
+        }
+
+        else
+        {
+            console.log('Vari is not undefined')
+        }
+
+        if (doesDrive && age>18)
+        {
+            console.log('you can drive')
+        }
+
+        else
+        {
+            console.log('you can not drive')
+        }
+
+        console.log(age== 55? 'age is 55' : 'age is not 55') // ternary operator
+
+switch (age)
+{
+    case 18:
+        console.log('you are 18')
+        break
+
+        case 28:
+        console.log('you are 28')
+        break
+
+        case 55:
+        console.log('you are 55')
+        break
+
+        default:
+            console.log('you have no age selected')
+            break
+}
+
+    </script>
+
+</body>
+
+</html>

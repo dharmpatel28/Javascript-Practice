@@ -1,0 +1,62 @@
+<html lang="en">
+
+<head>
+    <title> callback function </title>
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="heading">callback function</h1>
+        <div id="myfirst" class="child red good"> child 1
+            <ul class="this">
+                <li class="childul"> this</li>
+                <li class="childul"> is a</li>
+                <li class="childul"> list of </li>
+                <li class="childul"> my dream</li>
+            </ul>
+        </div>
+        <div class="child">child 2</div>
+        <div class="child">child 3</div>
+        <div class="child">child 4</div>
+        <form>
+            <a href="http://"> Go to code </a> <br> <br>
+            Select this website: <input type="text" id="">
+            <input type="button" id="btn" value="submit">
+        </form> <br> <br>
+
+    </div>
+    <div class="no">this is a dummy div1</div>
+    <div class="no">this is a dummy div2</div>
+    <div class="no">this is a dummy div3</div>
+    <h1>student list</h1>
+    <ul id="students"></ul>
+
+</body>
+
+<script>
+
+    function func1() {
+        return new Promise(function (resolve, reject) {
+            setTimeout(() => {
+                const error = true;
+                if (!error) { 
+                    console.log("your promise has been resolved")
+                    resolve();
+                }
+                else {
+                    console.log("your promise has been reject")
+                    reject('sorry not fulfilled')
+                }
+            }, 2000)
+        })
+    }
+
+    func1().then(function(){ 
+         console.log("Thanks for resolving")
+    }).catch(function(){
+        console.log("very bad Reason:")
+    })
+
+</script>
+
+</html>

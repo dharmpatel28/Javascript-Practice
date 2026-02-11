@@ -1,0 +1,49 @@
+<!-- Write a JavaScript program to create a new string from a given string changing the position of first and last characters. The string length must be greater than or equal to 1. -->
+
+
+<html>
+    <head>
+        <title>23 </title>
+        
+        New String will be: <input type="text" id="string">
+
+        <br>
+        <br>
+
+        <button onclick="String()"> Click </button>
+
+        <h4 id="ans" ></h4>
+        
+        <h4 id="ans1" ></h4>
+
+
+    </head>
+
+    <body> 
+
+    <script>
+
+       function String() 
+       {
+            Str1 = document.getElementById("string").value 
+
+           if (Str1.length <= 1)
+           {
+                document.getElementById("ans").innerHTML = Str1
+                console.log(Str1)
+           }
+
+           else
+           {
+                midstring = Str1.substring(1, Str1.length-1)
+                console.log(Str1)
+                document.getElementById("ans1").innerHTML = (Str1.charAt(Str1.length-1)) +  midstring + Str1.charAt(0)
+           }
+
+       }
+           
+
+    </script>
+
+    </body>
+</html>

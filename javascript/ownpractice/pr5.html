@@ -1,0 +1,46 @@
+Write a JavaScript program to compute the exponent of a number. 
+
+<br>
+<br>
+
+<html>
+
+<head>
+    <title>exponent</title>
+
+    Enter the base: <input type="number" id="base">
+    
+    <br>
+    <br>
+
+    Enter the exponent: <input type="number" id="exp">
+
+    <br>
+    <br>
+
+    <button onclick="number()">click</button>
+
+    <h4 id="a1"></h4>
+
+</head>
+
+<body>
+
+    <script>
+
+        function number() 
+        {
+            
+            var b = document.getElementById("base").value
+            var e = document.getElementById("exp").value
+
+            var sum = b**e
+
+            document.getElementById("a1").innerHTML = sum
+        }
+
+    </script>
+
+</body>
+
+</html>

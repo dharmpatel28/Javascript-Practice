@@ -1,0 +1,99 @@
+Write a function for searching JavaScript arrays with a binary search.
+<br>
+<br>
+
+
+<html>
+    <head>
+        <title>18 binary search</title>
+
+        Enter the size: <input type="text" id="arr">
+        
+        <br>
+        <br>
+
+        Enter the number you want to search: <input type="text" id="search">
+        <br>
+        <br>
+
+        <button onclick="binarySearch()"> click </button>
+
+        <h4 id="arr1"></h4>
+        <h4 id="arr2"></h4>
+        <h4 id="arr3"></h4>
+        <h4 id="arr4"></h4>
+        <h4 id="arr5"></h4>
+        <h4 id="arr6"></h4>
+        <h4 id="arr7"></h4>
+        <h4 id="arr8"></h4>
+        
+
+    </head>
+
+    <body>
+
+        <script>
+
+            function binarySearch()
+            {
+                var input = []
+                var size = document.getElementById("arr").value
+                var number = document.getElementById("search").value
+
+                for (var i = 0; i < size; i++)
+                {
+                    input[i] = prompt("Enter the element " + (i + 1))
+                }
+
+                console.log(input.length)
+                var low = 0
+
+                var high = input.length - 1
+
+                var mid = Math.floor( (low + high) / 2 )
+
+                var middle = input[Math.floor((input.length - 1)/2)]
+                console.log(middle)
+
+                if ( middle < number )
+                {
+                    low = mid + 1
+                    high = input.length - 1
+                    mid = Math.floor( (low + high) / 2 )
+                    middle = input[Math.floor((input.length - 1)/2)]
+                    
+                    document.getElementById("arr6").innerHTML = "if " + number
+                }
+                else if ( middle > number ) 
+                {
+                    low1 = 0
+                    high1 = mid - 1
+                    mid = Math.floor( (low + high) / 2 )
+                    middle = input[Math.floor((input.length - 1)/2)]
+                    
+                    document.getElementById("arr7").innerHTML = "else " + number
+                }
+                else
+                {
+                    document.getElementById("arr8").innerHTML = "the number you want to search is present at " + input.indexOf( number )
+                }
+
+                
+
+                document.getElementById("arr1").innerHTML = "Array element: " + input.sort() 
+
+                document.getElementById("arr2").innerHTML = "low: " + low
+
+                document.getElementById("arr3").innerHTML = "high: " + high
+                
+                document.getElementById("arr4").innerHTML = "mid index number: " + mid //+ " middle element: " + middle
+
+                document.getElementById("arr5").innerHTML = "index of number(from user): " + input.indexOf(number)
+               
+            }
+
+        </script>    
+
+    </body>
+
+</html>

@@ -1,0 +1,35 @@
+
+    import java.util.*;
+    import java.math.*;
+    class Diffie_Hellman {
+        public static double powers(double a, double b, double p){
+         if(b==1)
+          return a;
+        else
+         return ((Math.pow(a, b)) % p);     
+        }
+     public static void main(String[] args) {
+     double a,b,p,g;
+     double x,y,SecKeyA,SecKeyB;
+     
+     Scanner s = new Scanner(System.in);
+     System.out.println("Enter the value of P: ");
+     p = s.nextInt();
+     System.out.println("Enter the value of G: ");
+     g = s.nextInt();
+     System.out.println("Enter the private key of bhargav: ");
+     a = s.nextInt();
+    
+     x = powers(g,a,p);
+    
+     System.out.println("Enter the private key of govind: ");
+     b = s.nextInt();
+     
+     y = powers(g,b,p);
+    
+     SecKeyA = powers(y,a,p);
+     System.out.println("Secret code for bhargav is : " + SecKeyA);
+     SecKeyB = powers(x,b,p);
+     System.out.println("secret code for govind is: " + SecKeyB);
+    }
+    }
